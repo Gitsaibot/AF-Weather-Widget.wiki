@@ -1,8 +1,8 @@
 Since the Android framework is not built to accommodate customly rendered app widgets, certain workarounds must be used. The purpose of this feature is to enable correct rendering on all Android devices, by configuring the exact dimensions used when drawing the widget.
 
-Please note: This feature is only needed if you wish to change the rendering settings for AF Weather Widget. Depending on your device you may never need this feature, as the standard settings work on most devices.
+**Please note**: This feature is only needed if you wish to change the rendering settings for AF Weather Widget. Depending on your device you may never need this feature, as the standard settings work on most devices.
 
-The feature enables the following:
+### The feature enables the following:
 
 * Synchronize with the AF database to get the most popular, and thus likely correct, dimensions for your device.
 * Calibrate the widget to any device through the use of a calibration pattern.
